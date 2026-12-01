@@ -2,6 +2,33 @@
 # asset paths, but DO hand-edit the 'title' and 'caption' fields;
 # they are preserved across re-runs. 'date' comes from each source
 # filename's leading date stamp; rename the file to change it.
+- slug: peso-sc26
+  source: 2026-11-20-PESO-SC26-Highlight.pdf
+  date: '2026-11-20'
+  title: 'PESO at SC26: 14 Sessions in Chicago'
+  caption: 'PESO team members took part in 14 sessions at the SC26 supercomputing conference in Chicago,
+    November 15–20, 2026, as part of the broader Consortium for the Advancement of Scientific Software
+    (CASS) lineup: three tutorials (containers, Spack, and advanced MPI), two workshops, two workshop
+    papers, four Birds of a Feather sessions, and three exhibit-hall demos of E4S. The BoFs gathered community
+    input on user needs, scientific software ecosystems in the age of AI, MPICH, and workforce. Every
+    session is linked from pesoproject.org/sc26.'
+  notes_excerpt: ''
+  thumbnail: /files/highlights/peso-sc26/thumbnail.png
+  pdf: /files/highlights/peso-sc26/slide.pdf
+- slug: e4s-sc26
+  source: 2026-11-17-PESO-Highlight-E4S-at-SC26.pdf
+  date: '2026-11-17'
+  title: 'E4S at SC26: New Release, 5 Events'
+  caption: 'The E4S team released E4S 26.11 during SC26, with more than 125 HPC and AI packages for CPUs
+    and NVIDIA, AMD, and Intel GPUs, available as container images for Ubuntu and Rocky Linux. New in
+    this release are a browser-based remote desktop, more agentic-AI tools, and GPU communication runtimes.
+    E4S also appeared in five program events: two full-day tutorials, two workshop talks (including a
+    CANOPIE-HPC paper on continuous integration for E4S), and a research poster on layered container stacks.
+    The aim is to let users move from a laptop to a GPU cluster or commercial cloud without rebuilding
+    their software stack.'
+  notes_excerpt: ''
+  thumbnail: /files/highlights/e4s-sc26/thumbnail.png
+  pdf: /files/highlights/e4s-sc26/slide.pdf
 - slug: zero-to-lammps
   source: 2026-08-07-ASCR.Highlight.PESO.ZeroToLAMMPS.pptx
   date: '2026-08-07'

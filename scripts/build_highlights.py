@@ -10,6 +10,9 @@ YYYY.MM.DD) -- that date drives the most-recent-first ordering on the
 For each *.pptx in that folder, this script:
   1. Reads the slide title and speaker notes with python-pptx.
   2. Renders the slide to a full-size PDF with LibreOffice (`soffice`).
+     (A *.pdf source -- a slide already exported to PDF -- is copied
+     as-is instead; it has no title or notes, so its title and caption
+     must be hand-written in _data/highlights.yml.)
   3. Rasterizes page 1 of that PDF to a PNG thumbnail with `pdftoppm`.
   4. Writes/updates the corresponding entry in _data/highlights.yml,
      sorted by date, most recent first.
@@ -54,6 +57,8 @@ KNOWN_SLUGS = {
     "2026-08-06-E4S Highlight - Dont Debug It Alone .pptx": "e4s",
     "2026-08-07-ASCR.Highlight.PESO.ZeroToLAMMPS.pptx": "zero-to-lammps",
     "2026-08-04-ASCR.Highlight.PESO.SRP.pptx": "srp",
+    "2026-11-17-PESO-Highlight-E4S-at-SC26.pdf": "e4s-sc26",
+    "2026-11-20-PESO-SC26-Highlight.pdf": "peso-sc26",
 }
 
 # Matches a YYYY-MM-DD or YYYY.MM.DD stamp at the start of a filename.
@@ -158,9 +163,9 @@ def main():
     if not SOURCE_DIR.is_dir():
         sys.exit(f"Source directory not found: {SOURCE_DIR}")
 
-    pptx_files = sorted(SOURCE_DIR.glob("*.pptx"))
+    pptx_files = sorted(list(SOURCE_DIR.glob("*.pptx")) + list(SOURCE_DIR.glob("*.pdf")))
     if not pptx_files:
-        sys.exit(f"No .pptx files found in {SOURCE_DIR}")
+        sys.exit(f"No .pptx or .pdf files found in {SOURCE_DIR}")
 
     existing_by_slug = load_existing_data()
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -176,10 +181,14 @@ def main():
         slide_dir = OUTPUT_DIR / slug
         slide_dir.mkdir(parents=True, exist_ok=True)
 
-        prs = Presentation(pptx_path)
-        slide = prs.slides[0]
-        slide_title = extract_slide_title(slide)
-        notes = extract_notes(slide)
+        is_pdf = pptx_path.suffix.lower() == ".pdf"
+        if is_pdf:
+            slide_title, notes = "", ""
+        else:
+            prs = Presentation(pptx_path)
+            slide = prs.slides[0]
+            slide_title = extract_slide_title(slide)
+            notes = extract_notes(slide)
 
         date_str = extract_date(pptx_path.stem)
         if date_str is None:
@@ -188,9 +197,12 @@ def main():
                 "(expected YYYY-MM-DD-...); it will sort last on the page."
             )
 
-        pdf_path = convert_to_pdf(pptx_path, slide_dir)
         final_pdf = slide_dir / "slide.pdf"
-        pdf_path.replace(final_pdf)
+        if is_pdf:
+            shutil.copyfile(pptx_path, final_pdf)
+        else:
+            pdf_path = convert_to_pdf(pptx_path, slide_dir)
+            pdf_path.replace(final_pdf)
 
         thumb_path = render_thumbnail(final_pdf, slide_dir / "thumbnail")
 
@@ -203,7 +215,7 @@ def main():
             "date": date_str,
             "title": existing.get("title") or slide_title,
             "caption": existing.get("caption") or PLACEHOLDER_CAPTION,
-            "notes_excerpt": notes,
+            "notes_excerpt": notes or existing.get("notes_excerpt", ""),
             "thumbnail": f"/files/highlights/{slug}/{thumb_path.name}",
             "pdf": f"/files/highlights/{slug}/slide.pdf",
         }

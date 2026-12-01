@@ -8,7 +8,7 @@
   date: November 16, 2026
   category: document
 
-- title: DOE Computer Science PI Meeting 2026
+- title: 2026 DOE Computer Science PI Meeting
   link: /cs-pi-2026
   date: July 21-22, 2026
   category: event
@@ -54,7 +54,7 @@
   category: event
 
 - title: E4S Version 24.11 Release
-  link: https://e4s.io
+  link: /sc24
   date: November 15, 2024
   category: document
 
@@ -70,7 +70,7 @@
 
 - title: PESO at SC24 in Atlanta, GA
   link: /sc24
-  date: November 18 - 22, 2024
+  date: November 17-22, 2024
   category: event
 
 - title: BSSw Fellows Announced at USRSE24
@@ -79,6 +79,5 @@
   category: event
 
 - title: PESO at the Energy Earthshots Meeting
-  link: https://www.energy.gov/energy-earthshots-initiative
   date: September 4 - 5, 2024
   category: event

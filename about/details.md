@@ -21,7 +21,7 @@ PESO's annual budget is $4M, supporting about 40 staff members at 8 DOE labs, fo
 
 Through collaborations within the [Consortium for the Advancement of Scientific Software (CASS)](/engage/cass), PESO provides shared infrastructure, coordination, and stewardship practices that improve interoperability, quality, and adoption across a diverse software portfolio spanning applied math (FASTMath), AI/data/visualization (RAPIDS), programming models and runtimes (S4PST), and tools for performance and correctness (STEP). These activities are designed to complement — not replace — product-level stewardship by individual teams and SSOs.
 
-PESO leads or significantly staffs several CASS working groups, including Software Ecosystem, Integration, Impact Framework, Software Quality Assurance, and User-Developer Experience — the same five thrusts detailed on the [Thrusts](/thrusts) page. A CASS-wide Impact Framework, developed and led by PESO, gives the consortium a common, transparent way to track software stewardship activities and progress across the whole portfolio.
+PESO leads or significantly staffs several CASS working groups, including Software Ecosystem, Integration, Impact Framework, Software Quality Assurance, User-Developer Experience, and Workforce. Most of the [PESO thrusts](/thrusts) are carried out through these working groups. A CASS-wide Impact Framework, developed and led by PESO, gives the consortium a common, transparent way to track software stewardship activities and progress across the whole portfolio.
 
 ## Looking forward: AI and the Genesis Mission
 

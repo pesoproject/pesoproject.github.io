@@ -15,6 +15,22 @@ exclude:
   - .jekyll-cache
   - README.md
   - LICENSE
+  # Legacy planning-phase pages and internal drafts: kept in the repo, not published
+  - bofs.md
+  - FAQ.md
+  - CONTRIBUTING.md
+  - Meetings
+  - scripts
+  - peso-design-brief-build-stack.md
+  - peso-redesign-A-buildstack.html
+  - peso-redesign-B-editorial.html
+  - peso-redesign-C-signal.html
+  - files/2025PESOProjectReport_V2.pdf
+  - files/2025PESOProjectReport_V3.pdf
+  - files/2025PESOProjectReport_V4.pdf
+  - files/2023-08-31-PESOCommunityReport-Draft-V0.1.pdf
+  - files/PESOMeeting1.pdf
+  - site-review-checklist.md
 
 collections:
   ecosystem:

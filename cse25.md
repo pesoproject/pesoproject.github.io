@@ -8,7 +8,7 @@ permalink: /cse25
 ## PESO and CASS Events at [SIAM CSE25](https://www.siam.org/conferences-events/siam-conferences/cse25/){: .text-pink-500 underline}
 ### March 3-7, 2025
 
-The PESO project as part of the Consortium for the Advancement of Scientific Software (CASS) is involved in a number of event at [SIAM CSE25](https://www.siam.org/conferences-events/siam-conferences/cse25/){: .text-pink-500 underline}.  Please join us in Fort Worth!
+The PESO project as part of the Consortium for the Advancement of Scientific Software (CASS) took part in a number of events at [SIAM CSE25](https://www.siam.org/conferences-events/siam-conferences/cse25/){: .text-pink-500 underline} in Fort Worth.
 
 Day/Time<br>(CST time zone) | Event Type | Event Title (see linked program page for full details)
 :---     |    :------ |--------------------------------------------------------

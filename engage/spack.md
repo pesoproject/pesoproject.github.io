@@ -7,7 +7,7 @@ description: Spack - What and Why
 
 [Spack](https://spack.io) is the de facto standard for software delivery across the HPC ecosystem, giving teams a single tool to manage software complexity from laptops to leadership-class systems. Originally developed under the NNSA Advanced Simulation and Computing program and adopted as the primary integration tool during the DOE Exascale Computing Project, Spack is now a founding project of the [High Performance Software Foundation (HPSF)](/engage/hpsf) and a foundational component of the CASS ecosystem.
 
-- **Scale:** A community-maintained repository of more than 8,600 package recipes, backed by cloud-hosted build and test infrastructure that runs over 100,000 builds per week across Amazon Web Services and the University of Oregon's [Frank cluster](/engage/frank).
+- **Scale:** A community-maintained repository of more than 9,000 package recipes, backed by cloud-hosted build and test infrastructure that runs over 100,000 builds per week across Amazon Web Services and the University of Oregon's [Frank cluster](/engage/frank).
 - **A 1.0 milestone:** Spack reached its 1.0 release in FY2025, with follow-on releases addressing facility-specific challenges such as compiler mixing and expanded binary compatibility.
 - **The foundation for E4S:** Spack is the packaging technology [E4S](/engage/e4s) is built on.
 

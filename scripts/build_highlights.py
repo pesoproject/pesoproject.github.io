@@ -59,6 +59,7 @@ KNOWN_SLUGS = {
     "2026-08-04-ASCR.Highlight.PESO.SRP.pptx": "srp",
     "2026-11-17-PESO-Highlight-E4S-at-SC26.pdf": "e4s-sc26",
     "2026-11-20-PESO-SC26-Highlight.pdf": "peso-sc26",
+    "2026-12-04-Spack-HPCwire-2026-Highlight.pdf": "spack-hpcwire-2026",
 }
 
 # Matches a YYYY-MM-DD or YYYY.MM.DD stamp at the start of a filename.

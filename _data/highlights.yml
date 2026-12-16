@@ -2,6 +2,20 @@
 # asset paths, but DO hand-edit the 'title' and 'caption' fields;
 # they are preserved across re-runs. 'date' comes from each source
 # filename's leading date stamp; rename the file to change it.
+- slug: spack-hpcwire-2026
+  source: 2026-12-04-Spack-HPCwire-2026-Highlight.pdf
+  date: '2026-12-04'
+  title: 'Spack: 2026 HPCwire Readers'' Choice'
+  caption: Spack, the open-source HPC package manager, received the 2026 HPCwire Readers' Choice Award
+    for Best HPC/AI Programming Tool or Technology at SC26. The award is decided by a vote of HPCwire's
+    readers and follows Editors' Choice awards for Spack in 2023, 2024, and 2025. Spack is supported by
+    many contributors, including DOE laboratories, industry, and the High Performance Software Foundation
+    (HPSF). Within that broader effort, PESO provides the largest share of DOE Open Science support and
+    helps connect the Spack team with DOE facilities, laboratories, application teams, and E4S, which
+    delivers curated software stacks and containers built with Spack.
+  notes_excerpt: ''
+  thumbnail: /files/highlights/spack-hpcwire-2026/thumbnail.png
+  pdf: /files/highlights/spack-hpcwire-2026/slide.pdf
 - slug: peso-sc26
   source: 2026-11-20-PESO-SC26-Highlight.pdf
   date: '2026-11-20'
